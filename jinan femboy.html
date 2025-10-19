@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jinan 100% Femboy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f4f8;
+            color: #333;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 36px;
+            color: #ff7ab7;
+            font-weight: bold;
+            margin-bottom: 20px;
+            animation: fadeIn 2s ease-out;
+        }
+
+        .content p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            opacity: 0;
+            animation: fadeInUp 2s ease-out forwards;
+            animation-delay: 0.3s;
+        }
+
+        button {
+            background-color: #ff7ab7;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 30px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #ff4d8f;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 14px;
+            color: #777;
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+
+        @keyframes fadeInUp {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Jinan itu 100% Femboy!</h1>
+        </header>
+
+        <section class="content">
+            <p>Apakah kamu tahu? Jinan adalah seorang femboy sejati, 100% penuh dengan gaya, pesona, dan ekspresi feminin yang memikat!</p>
+            <button id="changeTextBtn">Klik untuk penjelasan lebih lanjut!</button>
+            <p id="explanation" class="hidden">Femboy adalah seorang pria yang menampilkan dirinya dengan gaya feminin, baik dalam cara berpakaian, sikap, maupun perilaku. Jinan tidak hanya sekadar mengadopsi gaya ini, tapi juga menjalani kehidupan dengan percaya diri penuh dalam tampilannya. Jinan adalah contoh nyata dari 'femboy' yang menawan!</p>
+        </section>
+
+        <footer>
+            <p>Created by atabik sang pembuat web</p>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById("changeTextBtn").addEventListener("click", function() {
+            let explanation = document.getElementById("explanation");
+            if (explanation.classList.contains("hidden")) {
+                explanation.classList.remove("hidden");
+                explanation.style.animation = "fadeInUp 1s ease-out forwards";
+            } else {
+                explanation.classList.add("hidden");
+            }
+        });
+    </script>
+</body>
+</html>
